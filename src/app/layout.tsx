@@ -37,9 +37,7 @@ export const metadata: Metadata = {
     images: ["/og-card.png"],
   },
   alternates: { canonical: "https://olytavern.com" },
-  icons: {
-    icon: [
-      { url: "/favicon.png", type: "image/png" },
+  icons: { icon: "/favicon.png", apple: "/apple-touch-icon.png" },
       
     ],
     apple: "/apple-touch-icon.png",
@@ -58,4 +56,5 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </html>
   );
 }
+
 
