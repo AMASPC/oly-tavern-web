@@ -1,4 +1,3 @@
-/* eslint-disable no-restricted-globals */
 const CACHE_NAME = "tavern-offline-v1";
 const OFFLINE_URL = "/";
 
@@ -50,3 +49,4 @@ globalThis.addEventListener("fetch", (event) => {
       })
   );
 });
+
