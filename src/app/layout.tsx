@@ -38,10 +38,6 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "https://olytavern.com" },
   icons: { icon: "/favicon.png", apple: "/apple-touch-icon.png" },
-      
-    ],
-    apple: "/apple-touch-icon.png",
-  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -56,5 +52,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     </html>
   );
 }
+
 
 
