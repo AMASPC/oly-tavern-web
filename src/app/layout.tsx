@@ -18,51 +18,38 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://olytavern.com'),
-  title: "The Towne Tavern | Olympia's Neighborhood Living Room",
-  description: "Experience the neighborhood vibe at The Towne Tavern in Olympia, WA. Cold drinks, tavern favorites, and a friendly crowd. No pretense, just a cozy hole-in-the-wall.",
+  metadataBase: new URL("https://olytavern.com"),
+  title: "The Town Tavern | Olympia's Neighborhood Living Room",
+  description: "The Town Tavern at 2020 Pacific Ave SE in Olympia, WA. Open daily 10 AM – 2 AM. Pull Tabs Happy Hour, Drink Happy Hour, Wednesday Bar Bingo, Free Pool Sundays, Bar Bites & Baskets, and full bar. 21+.",
   openGraph: {
-    title: "The Towne Tavern | Olympia's Neighborhood Living Room",
-    description: "Cold drinks, tavern favorites, and Olympia's friendliest crowd. Absolutely no pretense.",
+    title: "The Town Tavern | Olympia's Neighborhood Living Room",
+    description: "21+ Olympia neighborhood tavern. Daily Happy Hours, Wednesday Bar Bingo, Free Pool Sundays, Bar Bites & Baskets.",
     url: "https://olytavern.com",
-    siteName: "The Towne Tavern",
+    siteName: "The Town Tavern",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "The Towne Tavern - Your Neighborhood Living Room in Olympia, WA",
-      },
-    ],
+    images: [{ url: "/og-card.png", width: 1200, height: 630, alt: "The Town Tavern — 2020 Pacific Ave SE, Olympia, WA" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Towne Tavern | Olympia, WA",
-    description: "Your Neighborhood Living Room. Cold drinks, solid bites, and a friendly crowd.",
-    images: ["/og-image.png"],
+    title: "The Town Tavern | Olympia, WA",
+    description: "Open daily 10 AM – 2 AM. Daily Happy Hours, Wednesday Bar Bingo, Free Pool Sundays & Bar Bites & Baskets.",
+    images: ["/og-card.png"],
   },
-  alternates: {
-    canonical: "https://olytavern.com",
-  },
+  alternates: { canonical: "https://olytavern.com" },
   icons: {
-    icon: "/favicon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
     apple: "/apple-touch-icon.png",
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col bg-stone-950 text-stone-100">
         <WebVitals />
         <Analytics />
         <ServiceWorkerRegistrar />
